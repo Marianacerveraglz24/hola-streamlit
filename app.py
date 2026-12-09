@@ -34,3 +34,16 @@ st.map(pd.DataFrame({"lat": [LATITUD], "lon": [LONGITUD]}), zoom=14)
 st.header("4. Celebremos")
 if st.button("Lanzar globos 🎈"):
     st.balloons()
+
+# 5. Datos curiosos de Yucatán
+st.header("5. Datos curiosos de Yucatán")
+datos_curiosos = [
+    "🦖 En la costa norte está el cráter de Chicxulub, dejado por el asteroide "
+    "que hace unos 66 millones de años contribuyó a la extinción de los dinosaurios.",
+    "💧 Casi no hay ríos en la superficie: el agua corre bajo tierra y sale "
+    "a la luz en miles de cenotes.",
+    "🏛️ Chichén Itzá fue elegida en 2007 como una de las Nuevas Siete "
+    "Maravillas del Mundo.",
+]
+for dato in datos_curiosos:
+    st.markdown(f"- {dato}")
